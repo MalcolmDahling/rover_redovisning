@@ -11,8 +11,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="sv">
       <head>
         <meta
-          name="google-site-verification"
-          content="FqJT5i-3mgzYbeR59gzAhdHjASLvUOK4LDiNizKWobc"
+          name="robots"
+          content="noindex, nofollow, noarchive"
         />
 
         <meta
